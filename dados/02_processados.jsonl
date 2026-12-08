@@ -1,0 +1,40 @@
+{"full_name": "google/guava", "fracao_java": 1.0, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "dbeaver/dbeaver", "fracao_java": 0.99, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "apache/dubbo", "fracao_java": 0.997, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "alibaba/arthas", "fracao_java": 0.799, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "TheAlgorithms/Java", "fracao_java": 1.0, "candidatos": 136}
+{"full_name": "macrozheng/mall", "fracao_java": 1.0, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "zxing/zxing", "fracao_java": 0.733, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "alibaba/nacos", "fracao_java": 0.37, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "eugenp/tutorials", "fracao_java": 0.86, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "iluwatar/java-design-patterns", "fracao_java": 1.0, "candidatos": 38}
+{"full_name": "xuxueli/xxl-job", "fracao_java": 0.18, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "chinabugotech/hutool", "fracao_java": 1.0, "candidatos": 3}
+{"full_name": "apolloconfig/apollo", "fracao_java": 0.645, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "alibaba/canal", "fracao_java": 0.669, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "alibaba/spring-cloud-alibaba", "fracao_java": 0.999, "candidatos": 1}
+{"full_name": "alibaba/druid", "fracao_java": 0.988, "candidatos": 1}
+{"full_name": "OpenAPITools/openapi-generator", "fracao_java": 0.355, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "jenkinsci/jenkins", "fracao_java": 0.956, "candidatos": 14}
+{"full_name": "netty/netty", "fracao_java": 0.981, "candidatos": 52}
+{"full_name": "apache/incubator-seata", "fracao_java": 0.98, "candidatos": 15}
+{"full_name": "binarywang/WxJava", "fracao_java": 1.0, "candidatos": 24}
+{"full_name": "dataease/dataease", "fracao_java": 0.498, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "redisson/redisson", "fracao_java": 1.0, "candidatos": 3}
+{"full_name": "apache/flink", "fracao_java": 0.88, "candidatos": 220}
+{"full_name": "apache/skywalking", "fracao_java": 0.997, "candidatos": 241}
+{"full_name": "google/gson", "fracao_java": 1.0, "candidatos": 7}
+{"full_name": "YunaiV/ruoyi-vue-pro", "fracao_java": 0.998, "candidatos": 739}
+{"full_name": "keycloak/keycloak", "fracao_java": 0.932, "candidatos": 85}
+{"full_name": "elunez/eladmin", "fracao_java": 0.902, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "apache/rocketmq", "fracao_java": 0.998, "candidatos": 34}
+{"full_name": "mybatis/mybatis-3", "fracao_java": 1.0, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "linlinjava/litemall", "erro": "clone falhou: fatal: error processing shallow info: 4\n"}
+{"full_name": "apache/shardingsphere", "fracao_java": 0.984, "candidatos": 189}
+{"full_name": "dromara/Sa-Token", "fracao_java": 0.605, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "antlr/antlr4", "fracao_java": 0.331, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "APIJSON/APIJSON", "fracao_java": 1.0, "candidatos": 0, "motivo": "sem_candidatos"}
+{"full_name": "YunaiV/yudao-cloud", "fracao_java": 0.991, "candidatos": 642}
+{"full_name": "questdb/questdb", "fracao_java": 0.943, "candidatos": 943}
+{"full_name": "thingsboard/thingsboard", "fracao_java": 0.674, "candidatos": 0, "motivo": "fracao_java"}
+{"full_name": "floci-io/floci", "fracao_java": 0.976, "candidatos": 4936}

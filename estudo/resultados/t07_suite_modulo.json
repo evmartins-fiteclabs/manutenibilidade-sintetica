@@ -1,0 +1,32 @@
+{
+ "humano": {
+  "rc": 0,
+  "testes": {
+   "run": 84,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "falhas": []
+ },
+ "claude": {
+  "rc": 0,
+  "testes": {
+   "run": 84,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "falhas": []
+ },
+ "gemini": {
+  "rc": 0,
+  "testes": {
+   "run": 84,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "falhas": []
+ }
+}

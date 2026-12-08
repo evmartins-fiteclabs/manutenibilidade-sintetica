@@ -1,0 +1,21 @@
+T04 – JsonUtil.parseObjectWithType (implementação humana original)
+Projeto: apache/incubator-seata · commit 5c171c07f7cce8435133d008b2f0a7ce6914420a
+Arquivo: JsonUtil.java, linhas 134–148 (JavaDoc + método)
+
+```java
+    /**
+     * Deserialize the given JSON string to an object of the specified type.
+     *
+     * @param <T> the type of the object
+     * @param text the JSON string
+     * @param type the type to deserialize to
+     * @return the deserialized object
+     * @throws JsonParseException if deserialization fails
+     */
+    public static <T> T parseObjectWithType(String text, Type type) {
+        if (Objects.isNull(text) || Objects.isNull(type)) {
+            return null;
+        }
+        return getJsonSerializer(text).parseObjectWithType(text, type);
+    }
+```

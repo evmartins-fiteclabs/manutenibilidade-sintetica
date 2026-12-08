@@ -1,0 +1,51 @@
+{
+ "T01": {
+  "cobertura_metodo": 1.0,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "T06": {
+  "cobertura_metodo": 1.0,
+  "testes": {
+   "run": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "T08": {
+  "cobertura_metodo": 0.927536231884058,
+  "testes": {
+   "run": 32,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "T09": {
+  "cobertura_metodo": 0.9032258064516129,
+  "testes": {
+   "run": 77,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "T03": {
+  "cobertura_metodo": null,
+  "testes": null
+ },
+ "T07": {
+  "cobertura_metodo": 0.0,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ }
+}

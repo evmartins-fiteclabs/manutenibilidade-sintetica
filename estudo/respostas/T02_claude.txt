@@ -1,0 +1,32 @@
+The method returns false for null, empty or negative input. It accepts an optional 0x, 0X or # prefix, then checks that every remaining character is a hex digit. I wrote the loop by hand, so the class needs no new imports.
+
+java
+```java
+public static boolean isHexNumber(String str) {
+    if (str == null || str.isEmpty()) {
+        return false;
+    }
+    if (str.charAt(0) == '-') {
+        return false;
+    }
+    int index = 0;
+    if (str.startsWith("0x") || str.startsWith("0X")) {
+        index = 2;
+    } else if (str.startsWith("#")) {
+        index = 1;
+    }
+    if (index >= str.length()) {
+        return false;
+    }
+    for (int i = index; i < str.length(); i++) {
+        char c = str.charAt(i);
+        boolean isHexChar = (c >= '0' && c <= '9')
+                || (c >= 'a' && c <= 'f')
+                || (c >= 'A' && c <= 'F');
+        if (!isHexChar) {
+            return false;
+        }
+    }
+    return true;
+}
+```

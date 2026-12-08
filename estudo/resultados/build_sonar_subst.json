@@ -1,0 +1,240 @@
+[
+ {
+  "tarefa": "T07",
+  "versao": "humano",
+  "categoria": "dependente_externo",
+  "linha_ini": 57,
+  "linha_fim": 64,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1304,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": null,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T07",
+  "versao": "claude",
+  "categoria": "dependente_externo",
+  "linha_ini": 57,
+  "linha_fim": 64,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1388,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T07",
+  "versao": "gemini",
+  "categoria": "dependente_externo",
+  "linha_ini": 57,
+  "linha_fim": 64,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1310,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "humano",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 131,
+  "jdk": 8,
+  "status": "plausivel",
+  "segundos": 393,
+  "testes": {
+   "run": 13,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 1.0,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "claude",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 146,
+  "jdk": 8,
+  "status": "incorreta",
+  "segundos": 150,
+  "testes": {
+   "run": 13,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "gemini",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 143,
+  "jdk": 8,
+  "status": "incorreta",
+  "segundos": 58,
+  "testes": {
+   "run": 13,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "canario",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 153,
+  "jdk": 8,
+  "status": "plausivel",
+  "segundos": 148,
+  "testes": {
+   "run": 13,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "humano",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 79,
+  "linha_fim": 92,
+  "jdk": 17,
+  "status": "plausivel",
+  "segundos": 29811,
+  "testes": {
+   "run": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 0.0,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "claude",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 79,
+  "linha_fim": 92,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 276,
+  "testes": {
+   "run": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "gemini",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 79,
+  "linha_fim": 92,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 671,
+  "testes": {
+   "run": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T01",
+  "versao": "humano",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 126,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1537,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": null,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T01",
+  "versao": "claude",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 134,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 586,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T01",
+  "versao": "gemini",
+  "categoria": "autocontido",
+  "linha_ini": 120,
+  "linha_fim": 133,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 298,
+  "testes": {
+   "run": 9,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ }
+]

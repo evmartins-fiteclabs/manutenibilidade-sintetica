@@ -1,0 +1,17 @@
+{
+  "janela_commits": {"inicio": "2026-07-01", "fim": "2026-10-31"},
+  "criterios_corso": {
+    "estrelas_min": 500,
+    "fracao_java_min": 0.80,
+    "linhas_adicionadas_commit_min": 5,
+    "linhas_metodo_min": 5,
+    "cobertura_instrucoes_min": 0.80
+  },
+  "amostra": {"autocontido": 25, "dependente_de_classe": 30, "dependente_externo": 45},
+  "sonarqube": {
+    "imagem": "sonarqube@sha256:1ce197471f5f2bac347694a336862fd2c23e9f57c6edb46acebbfbe70f2c7d9c",
+    "versao": "26.11.0.134175",
+    "perfil": "Sonar way comprehensive"
+  },
+  "prompt": "Generate the implementation of {signature}. Return only the complete method in a single Java code block."
+}

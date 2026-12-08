@@ -1,0 +1,15 @@
+T05 – `ImmutableTimeZone.equals`
+java
+
+```java
+@Override
+public boolean equals(final Object obj) {
+    if (this == obj) {
+        return true;
+    }
+    if (!(obj instanceof ImmutableTimeZone)) {
+        return false;
+    }
+    return Objects.equals(timeZone, ((ImmutableTimeZone) obj).timeZone);
+}
+```

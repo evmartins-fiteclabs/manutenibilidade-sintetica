@@ -1,0 +1,16 @@
+T05.txt
+Java
+
+```
+    @Override
+    public boolean equals(final Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof ImmutableTimeZone) {
+            return timeZone.equals(((ImmutableTimeZone) obj).timeZone);
+        }
+        return false;
+    }
+
+```

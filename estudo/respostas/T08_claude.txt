@@ -1,0 +1,32 @@
+T08 – `XmlFrameDecoder.classifyBangMarkup`
+java
+
+```java
+private static BangMarkupKind classifyBangMarkup(final ByteBuf in, final int i, final int bufferLength) {
+    // in.getByte(i) == '<' and in.getByte(i + 1) == '!' are guaranteed by the caller.
+    final int pos = i + 2;
+    if (pos >= bufferLength) {
+        return BangMarkupKind.INDETERMINATE;
+    }
+    final byte b = in.getByte(pos);
+    if (b == '-') {
+        if (pos + 1 >= bufferLength) {
+            return BangMarkupKind.INDETERMINATE;
+        }
+        return in.getByte(pos + 1) == '-' ? BangMarkupKind.COMMENT : BangMarkupKind.NONE;
+    }
+    if (b == '[') {
+        for (int k = 0; k < CDATA_START_SUFFIX.length; k++) {
+            final int idx = pos + 1 + k;
+            if (idx >= bufferLength) {
+                return BangMarkupKind.INDETERMINATE;
+            }
+            if (in.getByte(idx) != CDATA_START_SUFFIX[k]) {
+                return BangMarkupKind.NONE;
+            }
+        }
+        return BangMarkupKind.CDATA;
+    }
+    return BangMarkupKind.NONE;
+}
+```

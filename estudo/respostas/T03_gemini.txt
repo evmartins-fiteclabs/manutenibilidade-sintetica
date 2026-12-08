@@ -1,0 +1,15 @@
+```java
+public void removeChannel(Long deviceId, IotModbusTcpServerTransactionChannel channel) {
+        if (deviceId == null || channel == null) {
+            return;
+        }
+        Deque<PendingRequest> queue = pendingRequests.get(deviceId);
+        if (CollUtil.isEmpty(queue)) {
+            return;
+        }
+        queue.removeIf(req -> req.getChannel() == channel);
+        if (queue.isEmpty()) {
+            pendingRequests.remove(deviceId, queue);
+        }
+    }
+```

@@ -1,0 +1,15 @@
+Deciding whether to drop empty queues.
+java
+```java
+public void removeChannel(Long deviceId, IotModbusTcpServerTransactionChannel channel) {
+    Deque<PendingRequest> queue = pendingRequests.get(deviceId);
+    if (queue == null) {
+        return;
+    }
+    // 按引用身份匹配连接：只删这条连接自己的条目，同一设备新连接的条目保留
+    boolean removed = queue.removeIf(req -> req.getChannel() == channel);
+    if (removed) {
+        log.debug("[removeChannel][设备 {} 清理了旧连接的待响应请求]", deviceId);
+    }
+}
+```

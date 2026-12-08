@@ -1,0 +1,36 @@
+{
+ "T07n": {
+  "tarefa": "T07",
+  "metodo": "static void setTcpMessageLength(ByteBuf buf)",
+  "repo": "netty/netty",
+  "cobertura_suite": 1.0,
+  "testes": {
+   "run": 84,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "padrao": "io/netty/handler/codec/dns/**/*"
+ },
+ "T01n": {
+  "tarefa": "T01",
+  "metodo": "static int numFds(long cmsgLen, int cmsgLenForFd, int sizeofInt)",
+  "repo": "netty/netty",
+  "cobertura_suite": 1.0,
+  "testes": {
+   "run": 31,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "padrao": "io/netty/channel/uring/**/*"
+ },
+ "T03n": {
+  "tarefa": "T03",
+  "metodo": "public void removeChannel(Long deviceId, IotModbusTcpServerTransactionChannel channel)",
+  "repo": "YunaiV/ruoyi-vue-pro",
+  "cobertura_suite": null,
+  "testes": null,
+  "padrao": "com/binarywang/wxjava/store/**/*"
+ }
+}

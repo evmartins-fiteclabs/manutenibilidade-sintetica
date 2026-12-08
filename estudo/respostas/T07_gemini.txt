@@ -1,0 +1,10 @@
+```java
+static void setTcpMessageLength(ByteBuf buf) {
+        final int messageLength = buf.readableBytes() - 2;
+        if (messageLength > MAX_TCP_MESSAGE_LENGTH) {
+            throw new IllegalArgumentException(
+                    "DNS message length " + messageLength + " exceeds maximum of " + MAX_TCP_MESSAGE_LENGTH);
+        }
+        buf.setShort(buf.readerIndex(), messageLength);
+    }
+```

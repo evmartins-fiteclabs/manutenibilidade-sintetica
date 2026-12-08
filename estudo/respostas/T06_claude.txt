@@ -1,0 +1,26 @@
+T06 – `RocketMQMessageConverterSupport.parseHeaderAsIntOrDefault`
+java
+
+```java
+private static int parseHeaderAsIntOrDefault(String headerName,
+		@Nullable Object rawValue) {
+	if (rawValue == null) {
+		return 0;
+	}
+	if (rawValue instanceof Integer intValue) {
+		return intValue;
+	}
+	String text = String.valueOf(rawValue).trim();
+	if (text.isEmpty()) {
+		return 0;
+	}
+	try {
+		return Integer.parseInt(text);
+	}
+	catch (NumberFormatException e) {
+		log.warn("Invalid value for header '{}', falling back to 0: {}",
+				headerName, e.getMessage());
+		return 0;
+	}
+}
+```

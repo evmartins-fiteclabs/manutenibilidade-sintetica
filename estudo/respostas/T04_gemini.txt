@@ -1,0 +1,12 @@
+T04.txt
+Java
+
+```
+    public static <T> T parseObjectWithType(String text, Type type) {
+        if (Objects.isNull(text) || Objects.isNull(type)) {
+            return null;
+        }
+        return getJsonSerializer(text).parseObject(text, type);
+    }
+
+```

@@ -1,0 +1,433 @@
+[
+ {
+  "tarefa": "T02",
+  "versao": "humano",
+  "categoria": "autocontido",
+  "linha_ini": 24,
+  "linha_fim": 30,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 232,
+  "testes": {
+   "run": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 0.45454545454545453,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "claude",
+  "categoria": "autocontido",
+  "linha_ini": 24,
+  "linha_fim": 33,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 183,
+  "testes": {
+   "run": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "gemini",
+  "categoria": "autocontido",
+  "linha_ini": 24,
+  "linha_fim": 30,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 137,
+  "testes": {
+   "run": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T02",
+  "versao": "canario",
+  "categoria": "autocontido",
+  "linha_ini": 24,
+  "linha_fim": 52,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 149,
+  "testes": {
+   "run": 4,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T05",
+  "versao": "humano",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 47,
+  "linha_fim": 57,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 335,
+  "testes": {
+   "run": 19,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 1.0,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T05",
+  "versao": "claude",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 47,
+  "linha_fim": 56,
+  "jdk": 21,
+  "status": "incorreta",
+  "segundos": 318,
+  "testes": {
+   "run": 19,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T05",
+  "versao": "gemini",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 47,
+  "linha_fim": 56,
+  "jdk": 21,
+  "status": "incorreta",
+  "segundos": 291,
+  "testes": {
+   "run": 19,
+   "failures": 1,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T04",
+  "versao": "humano",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 143,
+  "linha_fim": 148,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1307,
+  "testes": {
+   "run": 12,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 0.8571428571428571,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T04",
+  "versao": "claude",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 143,
+  "linha_fim": 148,
+  "jdk": 21,
+  "status": "invalida",
+  "segundos": 1142,
+  "testes": null,
+  "erros": [
+   "/w/json-common/json-common-core/src/main/java/org/apache/seata/common/json/JsonUtil.java:[147,35] no suitable method found for parseObject(java.lang.String,java.lang.reflect.Type)"
+  ]
+ },
+ {
+  "tarefa": "T04",
+  "versao": "gemini",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 143,
+  "linha_fim": 148,
+  "jdk": 21,
+  "status": "invalida",
+  "segundos": 1083,
+  "testes": null,
+  "erros": [
+   "/w/json-common/json-common-core/src/main/java/org/apache/seata/common/json/JsonUtil.java:[147,39] no suitable method found for parseObject(java.lang.String,java.lang.reflect.Type)"
+  ]
+ },
+ {
+  "tarefa": "T06",
+  "versao": "humano",
+  "categoria": "dependente_externo",
+  "linha_ini": 207,
+  "linha_fim": 220,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 190,
+  "testes": {
+   "run": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": null,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T06",
+  "versao": "gemini",
+  "categoria": "dependente_externo",
+  "linha_ini": 207,
+  "linha_fim": 220,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 100,
+  "testes": {
+   "run": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T01",
+  "versao": "gemini",
+  "categoria": "autocontido",
+  "linha_ini": 56,
+  "linha_fim": 67,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 260,
+  "testes": {
+   "run": 2,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T08",
+  "versao": "humano",
+  "categoria": "dependente_externo",
+  "linha_ini": 337,
+  "linha_fim": 363,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1022,
+  "testes": {
+   "run": 32,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": null,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T08",
+  "versao": "claude",
+  "categoria": "dependente_externo",
+  "linha_ini": 337,
+  "linha_fim": 363,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 303,
+  "testes": {
+   "run": 32,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T08",
+  "versao": "gemini",
+  "categoria": "dependente_externo",
+  "linha_ini": 337,
+  "linha_fim": 361,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 321,
+  "testes": {
+   "run": 32,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T08",
+  "versao": "canario",
+  "categoria": "dependente_externo",
+  "linha_ini": 337,
+  "linha_fim": 385,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 300,
+  "testes": {
+   "run": 32,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T09",
+  "versao": "humano",
+  "categoria": "dependente_externo",
+  "linha_ini": 79,
+  "linha_fim": 132,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 986,
+  "testes": {
+   "run": 77,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": null,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T09",
+  "versao": "claude",
+  "categoria": "dependente_externo",
+  "linha_ini": 79,
+  "linha_fim": 115,
+  "jdk": 21,
+  "status": "incorreta",
+  "segundos": 291,
+  "testes": {
+   "run": 77,
+   "failures": 3,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T09",
+  "versao": "gemini",
+  "categoria": "dependente_externo",
+  "linha_ini": 79,
+  "linha_fim": 100,
+  "jdk": 21,
+  "status": "incorreta",
+  "segundos": 290,
+  "testes": {
+   "run": 77,
+   "failures": 18,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "humano",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 52,
+  "linha_fim": 63,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 652,
+  "testes": {
+   "run": 3,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 0.0,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "claude",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 52,
+  "linha_fim": 63,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 670,
+  "testes": {
+   "run": 3,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "gemini",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 52,
+  "linha_fim": 88,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 697,
+  "testes": {
+   "run": 3,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T06",
+  "versao": "claude",
+  "categoria": "dependente_externo",
+  "linha_ini": 207,
+  "linha_fim": 227,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 59,
+  "testes": {
+   "run": 7,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ }
+]

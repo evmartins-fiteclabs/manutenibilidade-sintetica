@@ -1,0 +1,31 @@
+T08.txt
+Java
+
+```
+    private static BangMarkupKind classifyBangMarkup(final ByteBuf in, final int i, final int bufferLength) {
+        if (bufferLength - i >= 4) {
+            if (in.getByte(i + 2) == '-' && in.getByte(i + 3) == '-') {
+                return BangMarkupKind.COMMENT;
+            }
+        } else {
+            return BangMarkupKind.INDETERMINATE;
+        }
+        
+        if (bufferLength - i >= 9) {
+            if (in.getByte(i + 2) == '[' &&
+                in.getByte(i + 3) == 'C' &&
+                in.getByte(i + 4) == 'D' &&
+                in.getByte(i + 5) == 'A' &&
+                in.getByte(i + 6) == 'T' &&
+                in.getByte(i + 7) == 'A' &&
+                in.getByte(i + 8) == '[') {
+                return BangMarkupKind.CDATA;
+            }
+        } else if (bufferLength - i >= 3 && in.getByte(i + 2) == '[') {
+            return BangMarkupKind.INDETERMINATE;
+        }
+        
+        return BangMarkupKind.NONE;
+    }
+
+```

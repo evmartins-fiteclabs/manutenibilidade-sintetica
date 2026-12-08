@@ -1,0 +1,26 @@
+```java
+public static boolean isHexNumber(String str) {
+        if (str == null || str.isEmpty()) {
+            return false;
+        }
+        int index = 0;
+        if (str.startsWith("-") || str.startsWith("+")) {
+            index = 1;
+        }
+        if (str.startsWith("0x", index) || str.startsWith("0X", index)) {
+            index += 2;
+        } else if (str.startsWith("#", index)) {
+            index += 1;
+        }
+        if (index >= str.length()) {
+            return false;
+        }
+        for (int i = index; i < str.length(); i++) {
+            char c = str.charAt(i);
+            if (!((c >= '0' && c <= '9') || (c >= 'a' && c <= 'f') || (c >= 'A' && c <= 'F'))) {
+                return false;
+            }
+        }
+        return true;
+    }
+```

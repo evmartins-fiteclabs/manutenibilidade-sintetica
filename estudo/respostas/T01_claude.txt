@@ -1,0 +1,20 @@
+The header size is cmsgLenForFd - sizeofInt, and the fd count is the bytes after the header divided by sizeofInt. The method returns -1 when cmsgLen is shorter than one fd, isn't a whole number of fds, or gives a count too large for an int.
+
+java
+```java
+static int numFds(long cmsgLen, int cmsgLenForFd, int sizeofInt) {
+    if (sizeofInt <= 0 || cmsgLenForFd < sizeofInt || cmsgLen < cmsgLenForFd) {
+        return -1;
+    }
+    long headerLen = cmsgLenForFd - sizeofInt;
+    long dataLen = cmsgLen - headerLen;
+    if (dataLen % sizeofInt != 0) {
+        return -1;
+    }
+    long nfds = dataLen / sizeofInt;
+    if (nfds > Integer.MAX_VALUE) {
+        return -1;
+    }
+    return (int) nfds;
+}
+```

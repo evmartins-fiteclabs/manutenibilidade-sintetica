@@ -1,0 +1,28 @@
+T09.txt
+Java
+
+```
+    @Override
+    @SuppressWarnings("ReferenceEquality")
+    public ByteBuf cumulate(ByteBufAllocator alloc, ByteBuf cumulation, ByteBuf in) {
+        if (!cumulation.isReadable() && isOwnedCompositeBuf(cumulation)) {
+            // cumulation is empty, we can just release it and return 'in'.
+            // Ensure we return a CompositeByteBuf.
+            cumulation.release();
+            CompositeByteBuf composite = alloc.compositeBuffer(Integer.MAX_VALUE);
+            return composite.addComponent(true, in);
+        }
+        
+        CompositeByteBuf composite;
+        if (isOwnedCompositeBuf(cumulation)) {
+            composite = (CompositeByteBuf) cumulation;
+        } else {
+            composite = alloc.compositeBuffer(Integer.MAX_VALUE);
+            composite.addComponent(true, cumulation);
+        }
+        
+        addInput(alloc, composite, in);
+        return composite;
+    }
+
+```

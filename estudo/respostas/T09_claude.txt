@@ -1,0 +1,43 @@
+T09 – `AdaptiveCumulator.cumulate`
+Antes de chamar `addInput`, o código marca que `in` já foi repassado. Assim ele não é liberado duas vezes, porque `addInput` sempre assume a responsabilidade por `in`, mesmo quando dá erro.
+java
+
+```java
+@Override
+@SuppressWarnings("ReferenceEquality")
+public ByteBuf cumulate(ByteBufAllocator alloc, ByteBuf cumulation, ByteBuf in) {
+    if (!cumulation.isReadable()) {
+        cumulation.release();
+        return in;
+    }
+    CompositeByteBuf composite = null;
+    boolean inOwnershipTransferred = false;
+    boolean success = false;
+    try {
+        if (isOwnedCompositeBuf(cumulation)) {
+            composite = (CompositeByteBuf) cumulation;
+            // Writer index must equal capacity so new components are appended at the end.
+            if (composite.writerIndex() != composite.capacity()) {
+                composite.capacity(composite.writerIndex());
+            }
+        } else {
+            composite = alloc.compositeBuffer(Integer.MAX_VALUE)
+                    .addFlattenedComponents(true, cumulation);
+        }
+        // addInput always takes ownership of 'in' (released on both success and failure).
+        inOwnershipTransferred = true;
+        addInput(alloc, composite, in);
+        success = true;
+        return composite;
+    } finally {
+        if (!success) {
+            if (!inOwnershipTransferred) {
+                in.release();
+            }
+            if (composite != null && composite != cumulation) {
+                composite.release();
+            }
+        }
+    }
+}
+```

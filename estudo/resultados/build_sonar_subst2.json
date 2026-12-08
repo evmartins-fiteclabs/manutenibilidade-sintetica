@@ -1,0 +1,57 @@
+[
+ {
+  "tarefa": "T03",
+  "versao": "humano",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 241,
+  "linha_fim": 246,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 1248,
+  "testes": {
+   "run": 14,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "cobertura_metodo": 1.0,
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "claude",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 241,
+  "linha_fim": 251,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 244,
+  "testes": {
+   "run": 14,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ },
+ {
+  "tarefa": "T03",
+  "versao": "gemini",
+  "categoria": "dependente_de_classe",
+  "linha_ini": 241,
+  "linha_fim": 253,
+  "jdk": 21,
+  "status": "plausivel",
+  "segundos": 253,
+  "testes": {
+   "run": 14,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "erros": [],
+  "sonar_ok": true
+ }
+]
